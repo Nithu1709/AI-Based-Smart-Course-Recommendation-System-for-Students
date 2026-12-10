@@ -1,25 +1,27 @@
-🌷 SkillBloom -- AI-Powered Learning Recommendations for Students
+🌸 SkillBloom – AI-Based Course Recommendation System for Students
 
-🌟 Overview
+📌 Project Overview
 
 SkillBloom is a web-based AI course recommendation system that helps students find suitable online courses based on their interested domain and existing technical skills.
+The system analyzes the student's selected domain and entered skills to recommend relevant courses, helping students improve their knowledge and develop new skills.
 It provides personalized course suggestions to make learning easier and more effective.
 
-🎯 Key Goals
+🎯 Objectives
 
-- Understand students' learning interests.
-- Identify existing technical skills.
-- Recommend relevant learning resources.
-- Encourage continuous skill development.
-
-  
- 💻 Technology Stack
-
-| Component | Technology    |
-| Frontend  | HTML, CSS     |
-| Backend   | Python, Flask |
-| Database  | SQLite        |
-| Dataset   | CSV           |
+To provide personalized course recommendations.
+To identify courses based on students' existing skills.
+To help students explore different technology domains.
+To make online course selection easier.
+To support students in improving their technical knowledge.
+ 
+ 
+⚙ Technology  used
+ 
+Component      	Technology
+Frontend    -  	HTML, CSS
+Backend	    -   Python, Flask
+Database    -  	SQLite
+Dataset	    -   CSV
 
 ✨ What SkillBloom Offers
 
@@ -31,27 +33,28 @@ It provides personalized course suggestions to make learning easier and more eff
 - 📊 Course Difficulty Levels
 - 🔗 Direct Course Access Links
 
- 🗂️ Project Architecture
+  🏗️ Project Architecture
 
+```
 SkillBloom/
 │
 ├── backend/
 │   ├── app.py
 │   ├── recommendation.py
-│   ├── static/
-│   └── templates/
+│   ├── students.db
+│   ├── templates/
+│   └── static/
 │
 ├── data/
-│   ├── course_dataset.csv
-│   ├── course-recommendation.csv
-│   └── student_dataset.csv
+│   └── course_dataset.csv
 │
 ├── frontend/
-│   ├── index.html
-│   └── style.css
 │
-├── .gitignore
+├── images/
+│
 └── README.md
+```
+
 
 🚀 Getting Started
 
