@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Recommendations | SkillBloom</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <header class="top-header">
+        <h2>🌷 SkillBloom</h2>
+        <a href="{{ url_for('logout') }}" class="logout-btn">Logout</a>
+    </header>
+
+    <section class="result-heading">
+        <h1>Your Personalized Learning Journey 🩷</h1>
+        <p>Welcome, {{ email.split('@')[0] }}!</p>
+        <p>Explore courses selected for your learning interests.</p>
+    </section>
+
+    <section class="details-card">
+        <h3>✨ Your Selected Details</h3>
+        <p><strong>Domain:</strong> {{ domain }}</p>
+        <p><strong>Existing Skills:</strong> {{ skills }}</p>
+    </section>
+
+    <h2 class="courses-heading">🎯 Recommended Courses</h2>
+
+    <div class="course-grid">
+
+        {% if courses and courses|length > 0 %}
+
+            {% for course in courses %}
+
+                <div class="course-card">
+
+                    <span class="course-icon">📚</span>
+
+                    <h3>{{ course["Course"] }}</h3>
+
+                    <p>{{ course["Description"] }}</p>
+
+                    <div class="level">
+                        <strong>Difficulty Level:</strong>
+                        <span>{{ course["Level"] }}</span>
+                    </div>
+
+                    <p class="score">
+                        Skill Match Score: {{ course["Score"] }}
+                    </p>
+
+                    <a href="{{ course["Link"] }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="course-link">
+                        Explore Course ↗
+                    </a>
+
+                </div>
+
+            {% endfor %}
+
+        {% else %}
+
+            <div class="no-courses">
+                <h3>No courses available right now 🌷</h3>
+                <p>Please try again with another domain or skills.</p>
+            </div>
+
+        {% endif %}
+
+    </div>
+
+    <a href="{{ url_for('home') }}" class="back-btn">
+        ← Try Another Recommendation
+    </a>
+
+</div>
+
+</body>
+</html>

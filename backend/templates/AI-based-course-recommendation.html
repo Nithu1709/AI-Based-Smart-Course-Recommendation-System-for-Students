@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Recommendations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Welcome, {{ student_name }}!</h1>
+
+    <h2>Recommended Courses for {{ domain }}</h2>
+
+    <div class="course-container">
+
+        {% for course in recommendations %}
+
+        <div class="course-card">
+
+            <h3>{{ course['Course'] }}</h3>
+
+            <p>{{ course['Description'] }}</p>
+
+            <p><b>Required Skills:</b> {{ course['Skills'] }}</p>
+
+            <p><b>Difficulty:</b> {{ course['Level'] }}</p>
+
+            <a href="{{ course['Link'] }}" target="_blank">
+                View Course
+            </a>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+<a href="/" class="back-button">Back to Home</a>
+
+<br><br>
+
+<a href="/logout" class="back-button">Logout</a>
+
+</body>
+</html>

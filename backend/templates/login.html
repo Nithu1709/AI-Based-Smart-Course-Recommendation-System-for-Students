@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SkillBloom</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .password-box {
+            position: relative;
+            width: 100%;
+        }
+
+        .password-box input {
+            width: 100%;
+            padding-right: 45px;
+            box-sizing: border-box;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            font-size: 18px;
+            color: #AD718D;
+            user-select: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <div class="logo">☁️</div>
+
+            <h1>Welcome Back!</h1>
+
+            <p class="subtitle">
+                Your personalized learning journey starts here.
+            </p>
+
+            {% if request.args.get('registered') == 'success' %}
+                <p style="color: #319b79; margin-bottom: 15px;">
+                    Account created successfully! Please login. 🩵
+                </p>
+            {% endif %}
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+            <form action="{{ url_for('user_login') }}" method="POST">
+
+                <label>Email Address</label>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label>Password</label>
+
+                <div class="password-box">
+
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           placeholder="Enter your password"
+                           required>
+
+                    <span class="toggle-password"
+                          onclick="togglePassword()"
+                          id="eyeIcon">👁️</span>
+
+                </div>
+
+                <button type="submit">
+                    Login ✨
+                </button>
+
+            </form>
+
+            <p class="footer-text">
+                New to SkillBloom?
+                <a href="{{ url_for('register') }}">Create New Account</a>
+            </p>
+
+            <p class="footer-text">
+                Learn • Grow • Achieve ☁️
+            </p>
+
+        </div>
+
+    </div>
+
+    <script>
+        function togglePassword() {
+
+            const password = document.getElementById("password");
+            const eyeIcon = document.getElementById("eyeIcon");
+
+            if (password.type === "password") {
+                password.type = "text";
+                eyeIcon.textContent = "🙈";
+            } else {
+                password.type = "password";
+                eyeIcon.textContent = "👁️";
+            }
+
+        }
+    </script>
+
+</body>
+</html>

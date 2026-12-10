@@ -1,0 +1,34 @@
+Course,Domain,Description,Skills,Level,Link,Recommendation_Type
+Statistics for Data Science,Data Science,Learn statistical concepts for data analysis,Statistics,Beginner,https://www.khanacademy.org/math/statistics-probability,Skill-Based
+Data Visualization,Data Science,Learn to visualize and interpret data using visualization tools,Pandas Statistics,Intermediate,https://www.tableau.com/learn/training,Skill-Based
+SQL for Data Analysis,Data Science,Learn SQL queries for analysing structured data,SQL Database,Beginner,https://www.w3schools.com/sql/,Skill-Based
+Python for Data Science,Data Science,Learn Python libraries used in data science,Python,Beginner,https://www.kaggle.com/learn/python,Skill-Based
+Excel for Data Analysis,Data Science,Learn spreadsheet techniques for analysing data,Excel Statistics,Beginner,https://support.microsoft.com/excel,Skill-Based
+Power BI,Data Science,Learn to create interactive dashboards and reports,Data Analysis Excel,Intermediate,https://learn.microsoft.com/en-us/training/powerplatform/power-bi/,Skill-Based
+Exploratory Data Analysis,Data Science,Explore datasets and discover useful patterns,Python Pandas,Intermediate,https://www.kaggle.com/learn/data-cleaning,Skill-Based
+Data Analytics,Data Science,Understand data analysis methods and practical applications,Statistics SQL,Beginner,https://www.coursera.org/professional-certificates/google-data-analytics,Skill-Based
+Data Storytelling,Data Science,Learn to communicate data insights using visualisations,Statistics Visualization,Intermediate,https://www.tableau.com/learn/training,Skill-Based
+AI Fundamentals,Artificial Intelligence,Learn the basic concepts and applications of artificial intelligence,Python,Beginner,https://www.ibm.com/think/topics/artificial-intelligence,Skill-Based
+Natural Language Processing,Artificial Intelligence,Learn how computers understand and process human language,Python NLP,Intermediate,https://www.nltk.org/,Skill-Based
+Computer Vision,Artificial Intelligence,Learn image processing and computer vision techniques,Python OpenCV,Intermediate,https://opencv.org/,Skill-Based
+Generative AI,Artificial Intelligence,Understand generative AI models and their applications,Python AI,Beginner,https://www.coursera.org/learn/generative-ai-for-everyone,Skill-Based
+Deep Learning,Artificial Intelligence,Learn neural networks and deep learning fundamentals,Python Machine Learning,Advanced,https://www.deeplearning.ai/,Skill-Based
+AI Ethics,Artificial Intelligence,Understand responsible AI and ethical AI development,AI Fundamentals,Beginner,https://www.ibm.com/think/topics/ai-ethics,Skill-Based
+Ethical Hacking Fundamentals,Cyber Security,Learn the basics of ethical hacking and security testing,Networking Linux,Beginner,https://www.coursera.org/search?query=ethical%20hacking,Skill-Based
+Network Security,Cyber Security,Understand network protection and security principles,Networking Security,Beginner,https://www.cisco.com/site/us/en/learn/training-certifications/index.html,Skill-Based
+Cryptography,Cyber Security,Learn encryption and decryption techniques,Mathematics Programming,Intermediate,https://www.coursera.org/search?query=cryptography,Skill-Based
+Linux for Cyber Security,Cyber Security,Learn Linux commands and security fundamentals,Linux Networking,Beginner,https://training.linuxfoundation.org/,Skill-Based
+Web Application Security,Cyber Security,Understand common web vulnerabilities and security practices,HTML JavaScript Networking,Intermediate,https://portswigger.net/web-security,Skill-Based
+Digital Forensics,Cyber Security,Learn digital evidence investigation fundamentals,Networking Security,Advanced,https://www.coursera.org/search?query=digital%20forensics,Skill-Based
+HTML and CSS,Web Development,Learn to create and style web pages,HTML CSS,Beginner,https://developer.mozilla.org/en-US/docs/Learn,Skill-Based
+JavaScript Essentials,Web Development,Learn JavaScript programming for interactive websites,HTML CSS JavaScript,Beginner,https://javascript.info/,Skill-Based
+React JS,Web Development,Build interactive user interfaces using React,JavaScript HTML CSS,Intermediate,https://react.dev/learn,Skill-Based
+Flask Development,Web Development,Learn to build web applications using Python Flask,Python HTML CSS,Intermediate,https://flask.palletsprojects.com/en/stable/tutorial/,Skill-Based
+Backend Development,Web Development,Understand server-side development and APIs,Python SQL,Intermediate,https://developer.mozilla.org/en-US/docs/Learn/Server-side,Skill-Based
+Responsive Web Design,Web Development,Create websites that work across different screen sizes,HTML CSS,Beginner,https://web.dev/learn/design/,Skill-Based
+Supervised Machine Learning,Machine Learning,Learn regression and classification algorithms,Python Statistics,Beginner,https://www.coursera.org/learn/machine-learning,Skill-Based
+Unsupervised Learning,Machine Learning,Learn clustering and dimensionality reduction techniques,Python Statistics,Intermediate,https://scikit-learn.org/stable/unsupervised_learning.html,Skill-Based
+Neural Networks,Machine Learning,Understand artificial neural networks and their applications,Python Mathematics,Intermediate,https://www.tensorflow.org/learn,Skill-Based
+Machine Learning Model Evaluation,Machine Learning,Learn how to evaluate machine learning model performance,Python Statistics,Intermediate,https://scikit-learn.org/stable/modules/model_evaluation.html,Skill-Based
+Feature Engineering,Machine Learning,Learn to prepare and transform features for machine learning,Python Pandas,Advanced,https://www.kaggle.com/learn/feature-engineering,Skill-Based
+Scikit-learn Fundamentals,Machine Learning,Learn machine learning implementation using Scikit-learn,Python Machine Learning,Beginner,https://scikit-learn.org/stable/tutorial/index.html,Skill-Based

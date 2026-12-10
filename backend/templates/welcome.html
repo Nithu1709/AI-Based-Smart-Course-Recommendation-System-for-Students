@@ -1,0 +1,686 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome | SkillBloom</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(
+                135deg,
+                #FFF0F5,
+                #F8DDE8,
+                #F1EAF0,
+                #FCE5ED
+            );
+            color: #765565;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* FLOATING CLOUDS */
+
+        .floating-cloud {
+            position: fixed;
+            font-size: 65px;
+            opacity: 0.65;
+            z-index: 0;
+            pointer-events: none;
+            filter: drop-shadow(0 5px 8px rgba(173,113,141,0.12));
+        }
+
+        .cloud-one {
+            top: 15%;
+            left: 4%;
+            animation: cloudFloat 5s ease-in-out infinite;
+        }
+
+        .cloud-two {
+            top: 65%;
+            left: 10%;
+            font-size: 45px;
+            animation: cloudFloat 7s ease-in-out infinite;
+        }
+
+        .cloud-three {
+            top: 18%;
+            right: 5%;
+            font-size: 55px;
+            animation: cloudFloat 6s ease-in-out infinite;
+        }
+
+        .cloud-four {
+            bottom: 8%;
+            right: 12%;
+            font-size: 45px;
+            animation: cloudFloat 8s ease-in-out infinite;
+        }
+
+        @keyframes cloudFloat {
+            0%, 100% {
+                transform: translateY(0) translateX(0);
+            }
+
+            50% {
+                transform: translateY(-18px) translateX(12px);
+            }
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 7%;
+            border-bottom: 1px solid rgba(192,192,200,0.35);
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            font-family: 'Pacifico', cursive;
+            font-size: 27px;
+            color: #AD718D;
+        }
+
+        .logo span {
+            color: #A7A7B1;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #805B70;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #D98FA9;
+        }
+
+        .login-btn {
+            background: linear-gradient(135deg, #E8B6C8, #B8B8C2);
+            color: white !important;
+            padding: 10px 25px;
+            border-radius: 25px;
+        }
+
+        /* MAIN HERO */
+
+        .hero {
+            max-width: 1200px;
+            min-height: 75vh;
+            margin: auto;
+            padding: 65px 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            flex: 1;
+            animation: slideIn 1s ease;
+        }
+
+        .small-title {
+            color: #AD718D;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: clamp(38px, 5vw, 65px);
+            color: #AD718D;
+            line-height: 1.35;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #9696A5;
+        }
+
+        .hero h2 {
+            font-size: 19px;
+            color: #98677F;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            font-size: 14px;
+            line-height: 1.9;
+            color: #806B76;
+            max-width: 500px;
+            margin-bottom: 25px;
+        }
+
+        /* FEATURE CARDS */
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .feature {
+            background: rgba(255,255,255,0.75);
+            border: 1px solid #E5CFD9;
+            border-radius: 16px;
+            padding: 15px;
+            width: 145px;
+            text-align: center;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(150,112,128,0.08);
+        }
+
+        .feature:hover {
+            transform: translateY(-7px);
+            border-color: #B8B8C2;
+            box-shadow: 0 10px 22px rgba(150,112,128,0.18);
+        }
+
+        .feature .icon {
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .feature h3 {
+            font-size: 12px;
+            color: #967080;
+            margin-bottom: 5px;
+        }
+
+        .feature p {
+            font-size: 10px;
+            color: #927D88;
+            line-height: 1.6;
+        }
+
+        /* GET STARTED BUTTON */
+
+        .start-btn {
+            display: inline-block;
+            padding: 14px 38px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #E8AFC4, #B7B7C5);
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            box-shadow: 0 7px 22px rgba(173,113,141,0.25);
+            transition: 0.3s;
+            animation: glow 2.5s infinite;
+        }
+
+        .start-btn:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(135deg, #D98FA9, #9696A5);
+        }
+
+        /* ROBOT AREA */
+
+        .robot-area {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            min-height: 390px;
+        }
+
+        .robot {
+            position: relative;
+            width: 220px;
+            height: 200px;
+            border-radius: 42% 42% 35% 35%;
+            background: linear-gradient(145deg, #FFFFFF, #D9D9E2);
+            border: 5px solid #B9B9C6;
+            box-shadow:
+                inset -10px -12px 20px #B7B7C5,
+                inset 8px 8px 20px white,
+                0 20px 35px rgba(150,112,128,0.2);
+            animation: robotFloat 3s ease-in-out infinite;
+        }
+
+        .antenna {
+            position: absolute;
+            width: 5px;
+            height: 28px;
+            background: #A5A5B4;
+            top: -31px;
+            left: 50%;
+        }
+
+        .antenna::after {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: -6px;
+            width: 17px;
+            height: 17px;
+            border-radius: 50%;
+            background: #F4B8CB;
+            box-shadow: 0 0 15px #E8AFC4;
+        }
+
+        .ear {
+            position: absolute;
+            width: 32px;
+            height: 65px;
+            top: 55px;
+            background: linear-gradient(135deg, #E8B6C8, #AFAFBE);
+            border-radius: 15px;
+            border: 3px solid #B7B7C5;
+        }
+
+        .ear.left {
+            left: -30px;
+        }
+
+        .ear.right {
+            right: -30px;
+        }
+
+        .face {
+            position: absolute;
+            inset: 27px 23px;
+            border-radius: 35%;
+            background: #454451;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .eye {
+            width: 24px;
+            height: 31px;
+            border-radius: 50%;
+            background: #BDE9F5;
+            box-shadow: 0 0 12px #A7DDEB;
+            animation: blink 4s infinite;
+        }
+
+        .smile {
+            position: absolute;
+            bottom: 15px;
+            width: 27px;
+            height: 13px;
+            border-bottom: 3px solid #F3A9C0;
+            border-radius: 50%;
+        }
+
+        .blush {
+            position: absolute;
+            width: 22px;
+            height: 11px;
+            background: #F2AFC3;
+            border-radius: 50%;
+            bottom: 34px;
+            opacity: 0.7;
+        }
+
+        .blush.left {
+            left: 12px;
+        }
+
+        .blush.right {
+            right: 12px;
+        }
+
+        .robot-body {
+            position: absolute;
+            width: 135px;
+            height: 65px;
+            background: linear-gradient(135deg, #E8B6C8, #AFAFBE);
+            border: 4px solid #B7B7C5;
+            border-radius: 25px;
+            bottom: -55px;
+            left: 37px;
+        }
+
+        .book {
+            position: absolute;
+            bottom: -68px;
+            left: 62px;
+            font-size: 35px;
+        }
+
+        /* FLOATING DECORATIONS */
+
+        .heart {
+            position: absolute;
+            font-size: 25px;
+            animation: heartFloat 3s ease-in-out infinite;
+        }
+
+        .heart.one {
+            top: 20px;
+            left: 0;
+        }
+
+        .heart.two {
+            bottom: 40px;
+            right: 0;
+            animation-delay: 1s;
+        }
+
+        .sparkle {
+            position: absolute;
+            color: #A7A7B1;
+            font-size: 25px;
+            animation: sparkle 2s infinite alternate;
+        }
+
+        .sparkle.one {
+            top: 25px;
+            right: 45px;
+        }
+
+        .sparkle.two {
+            bottom: 70px;
+            left: 25px;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes robotFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-18px);
+            }
+        }
+
+        @keyframes blink {
+            0%, 45%, 50%, 100% {
+                transform: scaleY(1);
+            }
+
+            47%, 49% {
+                transform: scaleY(0.1);
+            }
+        }
+
+        @keyframes heartFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        @keyframes sparkle {
+            from {
+                opacity: 0.3;
+                transform: scale(0.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1.3);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 7px 18px rgba(173,113,141,0.2);
+            }
+
+            50% {
+                box-shadow: 0 8px 28px rgba(173,113,141,0.5);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #A18C9A;
+            font-size: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 750px) {
+
+            nav {
+                padding: 18px 5%;
+            }
+
+            .nav-links {
+                gap: 10px;
+            }
+
+            .nav-links a:not(.login-btn) {
+                display: none;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 45px 20px;
+            }
+
+            .description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .features {
+                justify-content: center;
+            }
+
+            .robot-area {
+                width: 100%;
+                min-height: 340px;
+            }
+
+            .floating-cloud {
+                font-size: 42px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- FLOATING CLOUDS -->
+
+    <div class="floating-cloud cloud-one">☁️</div>
+    <div class="floating-cloud cloud-two">☁️</div>
+    <div class="floating-cloud cloud-three">☁️</div>
+    <div class="floating-cloud cloud-four">☁️</div>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            🌸 Skill<span>Bloom</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="{{ url_for('welcome') }}">Home</a>
+
+            <a href="#features">Features</a>
+
+            <a href="{{ url_for('login') }}" class="login-btn">
+                Login ♡
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- WELCOME SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="small-title">
+                ♡ Your learning journey begins here
+            </div>
+
+            <h1>
+                Welcome to <span>SkillBloom!</span>
+            </h1>
+
+            <h2>
+                Your AI-Powered Learning Companion ✨
+            </h2>
+
+            <p class="description">
+                Discover the perfect courses tailored just for you.
+                Explore new skills, improve your knowledge and
+                take your next step towards a brighter future.
+            </p>
+
+            <!-- FEATURES -->
+
+            <div class="features" id="features">
+
+                <div class="feature">
+
+                    <div class="icon">🎀</div>
+
+                    <h3>Personalized Courses</h3>
+
+                    <p>
+                        Recommendations based on your interests.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <div class="icon">🤖</div>
+
+                    <h3>AI Learning</h3>
+
+                    <p>
+                        Smart course recommendations.
+                    </p>
+
+                </div>
+
+                <div class="feature">
+
+                    <div class="icon">🎓</div>
+
+                    <h3>Difficulty Levels</h3>
+
+                    <p>
+                        Beginner to advanced courses.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- GET STARTED -->
+
+            <a href="{{ url_for('login') }}" class="start-btn">
+                Get Started ♡ →
+            </a>
+
+        </div>
+
+        <!-- AI ROBOT -->
+
+        <div class="robot-area">
+
+            <div class="sparkle one">✦</div>
+            <div class="sparkle two">✧</div>
+
+            <div class="heart one">♡</div>
+            <div class="heart two">💗</div>
+
+            <div class="robot">
+
+                <div class="antenna"></div>
+
+                <div class="ear left"></div>
+                <div class="ear right"></div>
+
+                <div class="face">
+
+                    <div class="eye"></div>
+                    <div class="eye"></div>
+
+                    <div class="blush left"></div>
+                    <div class="blush right"></div>
+
+                    <div class="smile"></div>
+
+                </div>
+
+                <div class="robot-body"></div>
+
+                <div class="book">📖</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        Made with ♡ for your learning journey | SkillBloom 🌸
+    </footer>
+
+</body>
+
+</html>

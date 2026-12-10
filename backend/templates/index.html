@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Learning Path</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <header class="top-header">
+            <h2>🌷 SkillBloom</h2>
+            <a href="{{ url_for('logout') }}" class="logout-btn">Logout</a>
+        </header>
+
+        <section class="welcome-section">
+            <h1>Hello, {{ email.split('@')[0] }}! 🩷</h1>
+            <p>Let's discover courses that match your skills.</p>
+        </section>
+
+        <div class="recommendation-card">
+
+            <div class="card-icon">✨</div>
+
+            <h2>Find Your Perfect Courses</h2>
+
+            <p class="card-description">
+                Select your domain and enter your existing skills
+                to discover suitable courses.
+            </p>
+
+            <form action="{{ url_for('recommend') }}" method="POST">
+
+                <label>Select Your Domain</label>
+
+                <select name="domain" required>
+                    <option value="">Choose your domain</option>
+                    <option value="Data Science">Data Science</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Programming">Programming</option>
+                </select>
+
+                <label>Enter Your Existing Skills</label>
+
+                <input
+                    type="text"
+                    name="skills"
+                    placeholder="Example: Python, SQL, Statistics"
+                    required
+                >
+
+                <small>Separate multiple skills using commas.</small>
+
+                <button type="submit">
+                    Get Recommendations ✨
+                </button>
+
+            </form>
+
+        </div>
+
+        <p class="bottom-text">
+            Your skills today, your success tomorrow! 🌸
+        </p>
+
+    </div>
+
+</body>
+</html>
